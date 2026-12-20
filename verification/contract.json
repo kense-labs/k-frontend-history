@@ -1,0 +1,8 @@
+{
+  "scope": "前端 SPA 历史路由栈引擎，支持 push/back/forward 跳转并在中间位置 push 时截断旧前进历史。",
+  "domain": "栈长、当前游标与导航动作（push/back/forward）共 48 组路由历史验证。",
+  "mutant": [
+    "    hist.length = hist.index + 1;",
+    "    hist.length = hist.length + 1;"
+  ]
+}
