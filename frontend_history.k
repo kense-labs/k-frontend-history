@@ -1,7 +1,7 @@
 namespace frontend_history;
 
 import std;
-import .internal.core;
+import .internal.frontend_history_core;
 
 struct RouterHistory {
     index:   i64 = 0,
@@ -25,7 +25,7 @@ fn history_diagnostic(rc: i64) -> const u8[:] {
 
 // op: 0=push, 1=back, 2=forward
 fn navigate(hist: RouterHistory&, op: i64) -> NavResult {
-    if !core::valid_op(op) || hist.length <= 0 || hist.index < 0 || hist.index >= hist.length {
+    if !frontend_history_core::valid_op(op) || hist.length <= 0 || hist.index < 0 || hist.index >= hist.length {
         return NavResult { ok: false, rc: 1, index: hist.index, length: hist.length };
     }
     if op == 1 {
