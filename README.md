@@ -1,6 +1,6 @@
 # k-frontend-history
 
-K1348 · 页面历史路由 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1348 · 页面历史路由 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 前端 SPA 历史路由栈引擎，支持 push/back/forward 跳转并在中间位置 push 时截断旧前进历史。
 
@@ -11,7 +11,7 @@ K1348 · 页面历史路由 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import frontend_history;`：
 
 ```sh
-k add kense-labs/k-frontend-history --version "^0.1.0"
+k add kense-labs/k-frontend-history --version "^0.1.1"
 k lock
 k audit
 ```
