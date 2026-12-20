@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `cdd2fe3464cfc87c9966fa4883fe4838c521eb8a`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `5d6f20fe9d36ea8082d128e21557ff13881323a7`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为前端 SPA 历史路由栈引擎，支持 push/back/forward 跳转并在中间位置 push 时截断旧前进历史。
 - [独立判据及枚举](model.k) 生成 24 个观察值，期望为真的有 11 个，为假的有 13 个。
 - 输入边界为栈长、当前游标与导航动作（push/back/forward）共 48 组路由历史验证。
