@@ -16,7 +16,7 @@ struct NavResult {
     length: i64  = 0,
 }
 
-fn history_diagnostic(rc: i64) -> const u8[:] {
+inline fn history_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_navigation_op"; }
     if rc == 2 { return "history_boundary_reached"; }
@@ -24,7 +24,7 @@ fn history_diagnostic(rc: i64) -> const u8[:] {
 }
 
 // op: 0=push, 1=back, 2=forward
-fn navigate(hist: RouterHistory&, op: i64) -> NavResult {
+inline fn navigate(hist: RouterHistory&, op: i64) -> NavResult {
     if !frontend_history_core::valid_op(op) || hist.length <= 0 || hist.index < 0 || hist.index >= hist.length {
         return NavResult { ok: false, rc: 1, index: hist.index, length: hist.length };
     }
